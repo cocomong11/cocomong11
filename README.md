@@ -8,15 +8,24 @@
 
 ## Selected Projects
 
-### [SafePath AI](https://github.com/26-OSSP/2026_OSS_Project) · 실내 대피 위험도 분석
+### [안심잡](https://github.com/ansimjoba/dacon_project) · AI 구인공고 사기 위험 진단
 
-**Team Lead / Frontend** · 2026.05–06
+**AI / Backend** · DACON 프로젝트 · 2026.02
 
-- 실내 사진의 객체 탐지 결과를 바탕으로 재난약자 유형별 위험도를 비교하는 웹 서비스
-- React/Vite 기반 이미지 업로드, 사용자 유형 선택, 분석 결과 화면 및 위험도 시각화 구현
-- 서비스 기획, GitHub 버전 관리, 기능 명세 및 개발 문서 작성
+- 구인공고 및 이미지 내용을 분석해 사기 위험도를 진단하는 서비스
+- AI 분석 엔진 고도화 및 사업자 검증 로직 반영 ([PR #10](https://github.com/ansimjoba/dacon_project/pull/10))
+- 구글 로그인 구현 ([PR #15](https://github.com/ansimjoba/dacon_project/pull/15))
 
-`React` `Vite` · 팀 프로젝트: YOLO, FastAPI, EasyOCR
+`Python` `FastAPI`
+
+### [이음](https://github.com/sm-solux/31th_hello_lux_ieum_front) · 치매 환자·보호자·의료진을 위한 서비스
+
+**Frontend** · SOLUX 31기 · 2026 1학기–여름
+
+- 인지 퀴즈 및 활동 리포트 화면 개발
+- Playwright로 사용자 흐름 테스트
+
+`React` `TypeScript` · [Frontend](https://github.com/sm-solux/31th_hello_lux_ieum_front) · [Backend](https://github.com/sm-solux/31th_hello_lux_ieum_back)
 
 ### [fAIrmeet](https://github.com/osondoson-team/fAIrmeet) · AI 약속 장소 추천
 
@@ -27,13 +36,13 @@
 
 `Python` `FastAPI` `MySQL`
 
-### HaiperPage · 기업 산학협력
+### [HaiperPage](https://haip.kr/haiper-page/audit/) · 기업 산학협력
 
 **검색 노출 진단** · 2026.09–
 
 - 상품 상세페이지의 HTML 및 이미지 텍스트 수집과 검색 노출 진단 로직 개발
 
-`Python` `Playwright`
+`Python` `Playwright` · [공식 서비스](https://haip.kr/haiper-page/audit/) (소스코드 링크 아님)
 
 ### [스마트 분리수거기](https://github.com/sensor-recycle/campus-recycle) · 센서프로그래밍
 
@@ -72,12 +81,12 @@
 
 ## Other Experiences & Projects
 
-- **[이음](https://github.com/sm-solux/31th_hello_lux_ieum_front)** · SOLUX 31기 Frontend — 인지 퀴즈·리포트 화면 개발 및 Playwright 사용자 흐름 테스트 (2026 1학기–여름)
-- **아이하루** — 교사의 관찰 기록을 근거로 보육 문서 초안을 작성하는 서비스 (2026 여름)
+- **아이하루** — 교사의 관찰 기록을 근거로 보육 문서 초안을 작성하는 서비스 (2026 여름 · 소스코드 비공개)
 
 <details>
 <summary>기타 개발 프로젝트</summary>
 
+- **[SafePath AI](https://github.com/26-OSSP/2026_OSS_Project)** — 팀장 및 Frontend, 이미지 기반 실내 대피 위험도 분석 서비스 (2026.05–06)
 - [StudyTown](https://github.com/cocomong11/StudyTown) — 공부 타이머 및 미션 기반 학습 앱 (2026.03)
 - [Recipick](https://github.com/cocomong11/Recipick) — 레시피 탐색 및 저장 기능 (2025)
 - [SMMarble](https://github.com/cocomong11/SMMarble) — C 콘솔 보드게임 (2025)
