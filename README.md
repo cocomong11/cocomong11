@@ -90,8 +90,6 @@
 <summary>기타 개발 프로젝트</summary>
 
 - **[SafePath AI](https://github.com/26-OSSP/2026_OSS_Project)** — 팀장 및 Frontend, 실내 대피 위험도 분석 서비스 (2026.05–06) · [화면 구현 PR](https://github.com/26-OSSP/2026_OSS_Project/pull/3) · [위험도 시각화 개선 PR](https://github.com/26-OSSP/2026_OSS_Project/pull/40)
-- [StudyTown](https://github.com/cocomong11/StudyTown) — 공부 타이머 및 미션 기반 학습 앱 (2026.03)
 - [Recipick](https://github.com/cocomong11/Recipick) — 레시피 탐색 및 저장 기능 (2025)
-- [SMMarble](https://github.com/cocomong11/SMMarble) — C 콘솔 보드게임 (2025)
 
 </details>
