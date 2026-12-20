@@ -25,14 +25,15 @@
 - 인지 퀴즈 및 활동 리포트 화면 개발
 - Playwright로 사용자 흐름 테스트
 
-`React` `TypeScript` · [Frontend](https://github.com/sm-solux/31th_hello_lux_ieum_front) · [Backend](https://github.com/sm-solux/31th_hello_lux_ieum_back)
+`React` `TypeScript` · [Frontend](https://github.com/sm-solux/31th_hello_lux_ieum_front) · [Backend](https://github.com/sm-solux/31th_hello_lux_ieum_back) · [구현 안내](https://github.com/cocomong11/31th_1_hello_lux_ieum_front#readme)
 
 ### [fAIrmeet](https://github.com/osondoson-team/fAIrmeet) · AI 약속 장소 추천
 
 **Backend** · 2026.04–05
 
 - 여러 참여자의 출발 위치와 이동 수단을 반영하는 장소 추천 서비스
-- FastAPI 기반 모임 생성, 초대, 참여자 상태 관리 기능 구현
+- FastAPI 기반 모임 생성, 초대, 참가자 상태 관리 및 마이페이지 API 구현 ([PR #2](https://github.com/osondoson-team/fAIrmeet/pull/2))
+- 백엔드 A파트 정리 및 코드 개선 ([PR #9](https://github.com/osondoson-team/fAIrmeet/pull/9))
 
 `Python` `FastAPI` `MySQL`
 
@@ -63,6 +64,8 @@
 
 ## AI & Data Studies
 
+[논문·구현·실험 결과 모음 (AI Archive)](https://github.com/cocomong11/Chaehyun-AI-Archive#readme)
+
 | 주제 | 구현 및 분석 |
 | --- | --- |
 | RAG | [공통 논문 스터디](https://github.com/cocomong11/ai-study-2026-smwu) · [검색기·생성기 구조 분석](https://github.com/cocomong11/Chaehyun-AI-Archive/blob/main/RAG%20%EB%85%BC%EB%AC%B8%EB%B6%84%EC%84%9D-%EB%B0%95%EC%B1%84%ED%98%84.pdf) |
@@ -86,7 +89,7 @@
 <details>
 <summary>기타 개발 프로젝트</summary>
 
-- **[SafePath AI](https://github.com/26-OSSP/2026_OSS_Project)** — 팀장 및 Frontend, 이미지 기반 실내 대피 위험도 분석 서비스 (2026.05–06)
+- **[SafePath AI](https://github.com/26-OSSP/2026_OSS_Project)** — 팀장 및 Frontend, 실내 대피 위험도 분석 서비스 (2026.05–06) · [화면 구현 PR](https://github.com/26-OSSP/2026_OSS_Project/pull/3) · [위험도 시각화 개선 PR](https://github.com/26-OSSP/2026_OSS_Project/pull/40)
 - [StudyTown](https://github.com/cocomong11/StudyTown) — 공부 타이머 및 미션 기반 학습 앱 (2026.03)
 - [Recipick](https://github.com/cocomong11/Recipick) — 레시피 탐색 및 저장 기능 (2025)
 - [SMMarble](https://github.com/cocomong11/SMMarble) — C 콘솔 보드게임 (2025)
