@@ -1,4 +1,4 @@
-<h1 align="center">Chaehyun Park · 박채현</h1>
+<h1 align="center">Chaehyun Park</h1>
 <p align="center">
   AI Engineering at Sookmyung Women's University<br>
   AI Applications · Backend Development
