@@ -30,17 +30,22 @@
 
 ## Technical Skills
 
-| | |
-| :--- | :--- |
-| **Languages** | Python · TypeScript · JavaScript · C · Kotlin |
-| **AI / Data** | PyTorch · OpenCV · YOLO · pandas |
-| **Backend / Frontend** | FastAPI · React · React Native |
-| **Database** | MySQL · PostgreSQL |
-| **Tools** | Git · GitHub · Linux · Playwright · Raspberry Pi |
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+
+**AI / Data**  
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-273746?style=flat-square&logo=ultralytics&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+**Web / App**  
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+
+**Database**  
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Tools**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
 ## Additional Experience
 
 - **[오두막 책방](https://github.com/ezhye0n/31th_2_CtrlZ_odumak_back)** · PM — 9인 팀의 기능 기획 및 개발 일정 조율 (2026. 2학기 · 진행 중)
-- **[스마트 분리수거기](https://github.com/sensor-recycle/campus-recycle)** · Embedded — 카메라·센서 입력, 서보모터 분류 제어 및 적재량 측정 (2026. 2학기)
-- **[SafePath AI](https://github.com/26-OSSP/2026_OSS_Project)** · 팀장 / Frontend — 실내 대피 위험도 분석 및 시각화 ([#3](https://github.com/26-OSSP/2026_OSS_Project/pull/3), [#40](https://github.com/26-OSSP/2026_OSS_Project/pull/40), 2026.05–06)
 - **아이하루** — 교사의 관찰 기록을 활용한 보육 문서 초안 작성 서비스 (2026 여름 · 소스코드 비공개)
